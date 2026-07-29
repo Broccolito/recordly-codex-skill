@@ -1,0 +1,4 @@
+interface:
+  display_name: "Recordly App Demo"
+  short_description: "Record polished app demos with Recordly"
+  default_prompt: "Use $recordly-app-demo to record a polished app-window demo with cursor effects and click-triggered zooms."
